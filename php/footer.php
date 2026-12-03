@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/identificacao.php'; ?>
 <footer class="footer-dark">
     <div class="container footer-content">
         <div class="footer-info">
@@ -18,12 +19,13 @@
                 <a href="#cases">Cases</a>
                 <a href="#faq">FAQ</a>
                 <a href="#">Termos de Uso</a>
-                <a href="#">Política de Privacidade</a>
+                <a href="/pages/privacidade.php">Política de Privacidade</a>
             </nav>
         </div>
     </div>
     <div class="footer-bottom">
         <p>&copy; 2026 Weagles Consultoria e Tecnologia. Todos os direitos reservados.</p>
+        <p><?= htmlspecialchars(WEAGLES_NOME_EMPRESARIAL) ?> · CNPJ <?= htmlspecialchars(WEAGLES_CNPJ) ?></p>
     </div>
 </footer>
 

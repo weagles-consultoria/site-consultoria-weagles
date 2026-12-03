@@ -350,11 +350,10 @@ $metaPixelId = getenv('META_PIXEL_ID') ?: '';
         </section>
     </main>
 
-    <div id="exit-intent-popup" class="exit-popup" aria-hidden="true">
+    <div id="exit-intent-popup" class="exit-popup" role="dialog" aria-modal="true" aria-labelledby="exit-popup-title" aria-hidden="true" inert>
         <div class="exit-popup-card">
             <button id="close-exit-popup" class="exit-popup-close" type="button" aria-label="Fechar popup">&times;</button>
-            <span class="hero-badge">Antes de sair</span>
-            <h3>Você sabe onde sua empresa está perdendo venda?</h3>
+            <h3 id="exit-popup-title">Você sabe onde sua empresa está perdendo venda?</h3>
             <p>Abra o formulário e saia com um mapa inicial do seu funil comercial.</p>
             <button id="exit-popup-cta" class="btn-conversao-extrema" type="button">Ir para o formulário</button>
         </div>

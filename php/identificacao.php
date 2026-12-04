@@ -1,0 +1,5 @@
+<?php
+
+const WEAGLES_NOME_EMPRESARIAL = '65.578.769 CAIO PELLEGRINI';
+const WEAGLES_CNPJ = '65.578.769/0001-37';
+const WEAGLES_EMAIL_CONTATO = 'consultoriaweagles@gmail.com';

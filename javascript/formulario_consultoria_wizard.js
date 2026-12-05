@@ -21,6 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
             event.preventDefault();
             modal.style.display = "flex";
             restoreWizard();
+            form.querySelector(".wizard-body input, .wizard-body select, .wizard-body textarea")?.focus();
         });
     });
 

@@ -25,6 +25,22 @@
   let sourcePosition = 'pagina';
   let requestId = '';
 
+  const cookieBanner = document.getElementById('cookie-banner');
+  const popupSessionKey = 'weagles:diagnostic-popup:v1';
+  let popupState = '';
+  let delayFinished = false;
+  try { popupState = sessionStorage.getItem(popupSessionKey) || ''; } catch (_) { }
+
+  function rememberPopupState(state) {
+    popupState = state;
+    try { sessionStorage.setItem(popupSessionKey, state); } catch (_) { }
+  }
+
+  function canOpenPopup() {
+    return !dialog.open && document.visibilityState === 'visible' &&
+      (!cookieBanner || cookieBanner.hidden);
+  }
+
   function showError(message, field) {
     error.textContent = message;
     error.hidden = false;
@@ -64,21 +80,57 @@
     }
     return true;
   }
-  document.querySelectorAll('[data-open-form]').forEach(link => link.addEventListener('click', event => {
-    event.preventDefault();
-    opener = link;
-    sourcePosition = link.dataset.position || 'pagina';
+  function openForm(position, trigger) {
+    opener = trigger;
+    sourcePosition = position;
     if (!complete) showStep(currentStep);
     dialog.showModal();
     document.body.classList.add('form-is-open');
     if (complete) document.getElementById('form-success').focus();
     else document.getElementById('form-title').focus({preventScroll: true});
+  }
+
+  document.querySelectorAll('[data-open-form]').forEach(link => link.addEventListener('click', event => {
+    event.preventDefault();
+    if (dialog.open) return;
+    if (!popupState) rememberPopupState('opened');
+    openForm(link.dataset.position || 'pagina', link);
     window.WeaglesTracking?.formOpened(sourcePosition);
   }));
+
+  function openAfterDelay() {
+    if (!delayFinished || popupState || !canOpenPopup()) return;
+    rememberPopupState('opened');
+    openForm('popup_tempo', document.activeElement);
+  }
+
+  setTimeout(() => {
+    delayFinished = true;
+    openAfterDelay();
+  }, 8000);
+  document.addEventListener('visibilitychange', openAfterDelay);
+  if (cookieBanner) {
+    new MutationObserver(openAfterDelay).observe(cookieBanner, {
+      attributes: true,
+      attributeFilter: ['hidden'],
+    });
+  }
+
+  document.documentElement.addEventListener('pointerleave', event => {
+    if (event.pointerType !== 'mouse' || event.relatedTarget || event.clientY > 0 ||
+        popupState !== 'opened' || !canOpenPopup()) return;
+    rememberPopupState('finished');
+    openForm('popup_saida', document.activeElement);
+  });
+
   function close() { if (!busy) dialog.close(); }
   document.querySelectorAll('[data-close-form]').forEach(button => button.addEventListener('click', close));
   dialog.addEventListener('cancel', event => { if (busy) event.preventDefault(); });
-  dialog.addEventListener('close', () => { document.body.classList.remove('form-is-open'); opener?.focus({preventScroll: true}); });
+  dialog.addEventListener('close', () => {
+    if (dialog.open) return;
+    document.body.classList.remove('form-is-open');
+    opener?.focus({preventScroll: true});
+  });
   next.addEventListener('click', () => { if (validateStep()) showStep(2); });
   back.addEventListener('click', () => showStep(1));
   form.addEventListener('keydown', event => {
@@ -116,6 +168,7 @@
       const result = await response.json();
       if (!response.ok || result.ok !== true || typeof result.lead_id !== 'string' || !result.lead_id.trim()) throw Error('not_recorded');
       complete = true;
+      rememberPopupState('finished');
       clearError();
       steps.forEach(fieldset => { fieldset.hidden = true; fieldset.disabled = true; });
       document.querySelector('.form-progress').hidden = true;

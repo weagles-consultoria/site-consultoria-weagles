@@ -14,10 +14,8 @@ RUN sed -i '/<Directory \/var\/www\/>/,/<\/Directory>/ s/AllowOverride None/Allo
 WORKDIR /var/www/html
 
 # Copy project files
-COPY . /var/www/html/
-
-# Set permissions
-RUN chown -R www-data:www-data /var/www/html
+COPY --chown=www-data:www-data . /var/www/html/
+RUN chown www-data:www-data /var/www/html
 
 # Expose port 80
 EXPOSE 80

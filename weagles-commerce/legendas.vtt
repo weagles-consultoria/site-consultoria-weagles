@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.420 --> 00:00:06.019
+O Weagles Commerce conecta o ERP do
+lojista ao Mercado Livre. Neste exemplo
+
+00:00:06.019 --> 00:00:10.798
+ilustrativo, o lojista revisa as
+permissões e autoriza sua loja.
+
+00:00:12.300 --> 00:00:18.247
+A loja vincula o anúncio do puxador ao
+código do produto no ERP. O exemplo mostra
+
+00:00:18.247 --> 00:00:23.681
+a atualização do preço, quarenta e nove
+reais e noventa centavos, e de dez
+
+00:00:23.681 --> 00:00:25.223
+unidades disponíveis.
+
+00:00:26.720 --> 00:00:32.754
+Entra um pedido simulado de uma unidade. O
+ERP identifica o produto, reserva uma
+
+00:00:32.754 --> 00:00:36.752
+unidade e passa a oferecer nove unidades
+disponíveis.
+
+00:00:38.262 --> 00:00:43.696
+O novo saldo é enviado ao anúncio
+vinculado. Se chegar a mesma notificação
+
+00:00:43.696 --> 00:00:49.205
+de novo, a quantidade disponível continua
+nove. Esta demonstração usa dados
+
+00:00:49.205 --> 00:00:52.436
+fictícios e não se conecta ao Mercado
+Livre.

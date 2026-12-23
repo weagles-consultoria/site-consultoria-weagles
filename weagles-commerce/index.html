@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Demonstração do Weagles Commerce para catálogo, estoque e pedidos do Mercado Livre.">
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://weagles.com.br/weagles-commerce/">
+    <meta name="theme-color" content="#102522">
+    <title>Weagles Commerce | Demonstração para o Mercado Livre</title>
+    <link rel="stylesheet" href="./estilo.css">
+</head>
+<body>
+    <header class="bar">
+        <div class="wrap nav">
+            <span class="brand">Weagles Commerce</span>
+            <a href="#fluxo">Como funciona</a>
+        </div>
+    </header>
+    <main>
+        <section class="hero wrap" aria-labelledby="titulo">
+            <div class="intro">
+                <p class="label">Demonstração para o Mercado Livre</p>
+                <h1 id="titulo">Catálogo e pedidos conectados ao ERP</h1>
+                <p>O Weagles Commerce foi projetado para vincular anúncios ao catálogo do lojista, sincronizar preços e estoque e trazer pedidos para o ERP.</p>
+                <p class="notice"><strong>Integração em desenvolvimento.</strong> O vídeo mostra um fluxo ilustrativo, com pedidos, preços e conexão ao Mercado Livre simulados.</p>
+            </div>
+            <figure class="player">
+                <video controls playsinline preload="metadata" poster="./capa.webp" aria-label="Demonstração narrada do fluxo de catálogo, estoque e pedidos">
+                    <source src="./demonstracao.mp4" type="video/mp4">
+                    <track kind="captions" src="./legendas.vtt" srclang="pt-BR" label="Português (Brasil)" default>
+                    <a href="./demonstracao.mp4">Baixar vídeo da demonstração</a>
+                </video>
+                <figcaption><span>Narração e legendas em português</span><a href="./demonstracao.mp4" download>Baixar vídeo</a></figcaption>
+            </figure>
+        </section>
+        <section id="fluxo" class="wrap flow" aria-labelledby="fluxo-titulo">
+            <div>
+                <h2 id="fluxo-titulo">Da autorização ao pedido</h2>
+                <p class="support">O ERP mantém o saldo disponível de cada produto.</p>
+            </div>
+            <ol>
+                <li><strong>Autorizar a loja</strong><span>O lojista revisa o acesso solicitado e autoriza a conexão no Mercado Livre.</span></li>
+                <li><strong>Vincular o anúncio ao SKU</strong><span>O preço vem do ERP. No exemplo, o puxador custa R$ 49,90 e começa com 10 unidades disponíveis.</span></li>
+                <li><strong>Registrar o pedido</strong><span>O ERP recebe o pedido simulado, reserva uma unidade e atualiza o anúncio com 9 unidades disponíveis.</span></li>
+            </ol>
+        </section>
+        <footer class="wrap footer"><a href="/">Weagles</a> · Weagles Tech</footer>
+    </main>
+</body>
+</html>

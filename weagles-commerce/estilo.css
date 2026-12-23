@@ -17,7 +17,7 @@ h2 { font-size: clamp(1.8rem, 3.1vw, 2.8rem); line-height: 1.08; }
 .intro .notice { margin: 1.4rem 0 0; border-left: 3px solid #4a947c; padding-left: 1rem; }
 .notice strong { color: var(--ink); }
 .player { margin: 0; overflow: hidden; background: white; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 20px 55px #10252218; }
-video { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--ink); }
+video { display: block; width: 100%; aspect-ratio: 8 / 5; background: var(--ink); }
 figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .45rem 1rem; padding: .8rem 1rem; color: var(--muted); font-size: .95rem; }
 .flow { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); gap: 1.25rem clamp(2rem, 5vw, 5rem); border-top: 1px solid var(--line); padding-block: 2.5rem 3rem; }
 .flow ol { margin: 0; padding-left: 1.55rem; display: grid; gap: 1rem; }

@@ -1,0 +1,33 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.814
+Aqui é a tela de estoque do ERP. Para este
+teste, eu cadastrei um puxador com dez
+
+00:00:05.814 --> 00:00:06.432
+unidades.
+
+00:00:07.000 --> 00:00:12.310
+Na venda de e-commerce, eu escolho Mercado
+Livre, informo o número do pedido e busco o
+
+00:00:12.310 --> 00:00:13.545
+produto pelo código.
+
+00:00:14.685 --> 00:00:19.644
+Confiro uma unidade no valor de quarenta e
+nove reais e noventa centavos e registro a
+
+00:00:19.644 --> 00:00:19.994
+venda.
+
+00:00:22.937 --> 00:00:26.646
+Quando volto ao estoque, o saldo já está em
+nove.
+
+00:00:26.906 --> 00:00:31.916
+Esse lançamento é manual. A importação de
+pedidos e a atualização do anúncio ainda
+
+00:00:31.916 --> 00:00:34.542
+dependem da integração com o Mercado Livre.

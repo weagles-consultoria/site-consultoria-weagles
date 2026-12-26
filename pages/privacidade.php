@@ -48,7 +48,7 @@
             <img src="/image/nova-logo-weagles.png" alt="Weagles">
         </a>
         <h1>Política de Privacidade</h1>
-        <p>Atualizada em [data da publicação]</p>
+        <p>Atualizada em 26/12/2026</p>
         <p>A Weagles Tech é operada por <strong><?= htmlspecialchars(WEAGLES_NOME_EMPRESARIAL) ?></strong>, CNPJ <strong><?= htmlspecialchars(WEAGLES_CNPJ) ?></strong>.</p>
 
         <h2>Formulário de diagnóstico comercial</h2>

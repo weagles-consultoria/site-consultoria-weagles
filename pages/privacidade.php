@@ -29,6 +29,12 @@
             font-size: 1.2rem;
             margin: 1.5rem 0 0.3rem;
         }
+        .privacidade p {
+            margin-bottom: 0.75rem;
+        }
+        .privacidade strong {
+            font-weight: 700;
+        }
         .privacidade a {
             color: #b9d7ff;
             text-decoration: underline;

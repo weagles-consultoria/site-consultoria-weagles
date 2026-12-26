@@ -55,7 +55,7 @@
         <p>Ao enviar o formulário, você fornece nome, e-mail, telefone e informações sobre o seu negócio. A Weagles Tech registra essas informações no CRM para atender ao pedido de diagnóstico. A equipe pode entrar em contato pelo WhatsApp informado.</p>
 
         <h2>Sessão e medição de campanhas</h2>
-        <p>O site usa um cookie de sessão para manter a navegação. Quando o Pixel da Meta está habilitado, ele recebe eventos de visualização de página e de envio do formulário para medir campanhas.</p>
+        <p>O site usa um cookie de sessão para manter a navegação. Quando o Pixel da Meta está habilitado, ele recebe eventos de visualização de página e de envio do formulário para medir campanhas. Na página inicial, você pode ver os detalhes e <a href="/privacidade.html">recusar a medição</a>.</p>
 
         <h2>Integração com marketplaces</h2>
         <p>A Weagles Tech conecta lojas do TikTok Shop, do Mercado Livre e de outros marketplaces ao sistema de gestão do lojista. A conexão só acontece depois que o lojista autoriza.</p>
